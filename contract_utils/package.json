@@ -1,0 +1,21 @@
+{
+  "name": "basic",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ethereumjs/common": "^4.4.0",
+    "@ethereumjs/tx": "^5.4.0",
+    "axios": "^1.8.4",
+    "ethereumjs-util": "^7.1.5",
+    "ethers": "^6.15.0",
+    "rlp": "^3.0.0",
+    "web3": "^1.9.0"
+  }
+}

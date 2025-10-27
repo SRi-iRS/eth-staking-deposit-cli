@@ -17,8 +17,8 @@ MEKONG = 'mekong'
 
 # Mainnet setting
 MainnetSetting = BaseChainSetting(
-    NETWORK_NAME=MAINNET, GENESIS_FORK_VERSION=bytes.fromhex('00000000'),
-    GENESIS_VALIDATORS_ROOT=bytes.fromhex('4b363db94e286120d76eb905340fdd4e54bfe9f06bf33ff6cf5ad27f511bfe95'))
+    NETWORK_NAME=MAINNET, GENESIS_FORK_VERSION=bytes.fromhex('10000038'),
+    GENESIS_VALIDATORS_ROOT=bytes.fromhex('55abd37c0bfbb9cb97eb27702b38a641b1406e4f352916aa45bbff05d45e68d1'))
 # Sepolia setting
 SepoliaSetting = BaseChainSetting(
     NETWORK_NAME=SEPOLIA, GENESIS_FORK_VERSION=bytes.fromhex('90000069'),
