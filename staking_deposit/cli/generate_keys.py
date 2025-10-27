@@ -116,6 +116,8 @@ def generate_keys(ctx: click.Context, validator_start_index: int,
     mnemonic = ctx.obj['mnemonic']
     mnemonic_password = ctx.obj['mnemonic_password']
     amounts = [MAX_DEPOSIT_AMOUNT] * num_validators
+    print("max", MAX_DEPOSIT_AMOUNT)
+
     folder = os.path.join(folder, DEFAULT_VALIDATOR_KEYS_FOLDER_NAME)
     chain_setting = get_chain_setting(chain)
     if not os.path.exists(folder):

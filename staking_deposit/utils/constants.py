@@ -14,8 +14,11 @@ BLS_WITHDRAWAL_PREFIX = bytes.fromhex('00')
 ETH1_ADDRESS_WITHDRAWAL_PREFIX = bytes.fromhex('01')
 
 ETH2GWEI = 10 ** 9
-MIN_DEPOSIT_AMOUNT = 2 ** 0 * ETH2GWEI
-MAX_DEPOSIT_AMOUNT = 2 ** 5 * ETH2GWEI
+# MIN_DEPOSIT_AMOUNT = 2 ** 0 * ETH2GWEI
+# MAX_DEPOSIT_AMOUNT = 2 ** 5 * ETH2GWEI
+
+MIN_DEPOSIT_AMOUNT = 1000 * ETH2GWEI                      # or smaller
+MAX_DEPOSIT_AMOUNT = 32000 * ETH2GWEI                  # exact cap at 32K
 
 
 # File/folder constants
